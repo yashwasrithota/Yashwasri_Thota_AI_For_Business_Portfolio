@@ -10,7 +10,7 @@ classification, support vector machines, decision trees,
 dimensionality reduction, artificial neural networks,
 and natural language processing.
 
-### Skills Developed
+## Skills Developed
 •⁠  ⁠Data preprocessing
 •⁠  ⁠Machine learning model development
 •⁠  ⁠Model evaluation and tuning
