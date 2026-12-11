@@ -11,13 +11,13 @@ dimensionality reduction, artificial neural networks,
 and natural language processing.
 
 ## Skills Developed
-•⁠  ⁠Data preprocessing
-•⁠  ⁠Machine learning model development
-•⁠  ⁠Model evaluation and tuning
-•⁠  ⁠Data visualization
-•⁠  ⁠Classification techniques
-•⁠  ⁠Neural network implementation
-•⁠  ⁠Natural language processing
+- ⁠Data preprocessing
+- ⁠Machine learning model development
+-  ⁠Model evaluation and tuning
+- ⁠Data visualization
+-  ⁠Classification techniques
+-⁠  ⁠Neural network implementation
+-  ⁠Natural language processing
 
 ### How These Projects Prepare Me for Real-World ML Tasks
 These projects helped me understand how machine learning
